@@ -1,0 +1,19 @@
+english c01 ok   19.3s 
+english c02 ok   4.4s 
+english c03 ok   4.8s 
+english c04 ok   3.1s 
+english c05 ok   3.8s 
+english c06 ok   4.6s 
+english c07 ok   4.7s 
+english c08 ok   4.8s 
+english c09 ok   4.0s 
+english c10 ok   3.6s 
+english c11 ok   4.2s 
+english c12 ok   3.4s 
+english c13 ok   2.3s 
+english c14 ok   3.7s 
+
+Interpreter: ollama qwen3:4b
+| Set | Commands | Understood correctly | Accuracy | WER | Avg seconds |
+|---|---|---|---|---|---|
+| english | 14 | 14 | 100% | - | 5.1 |

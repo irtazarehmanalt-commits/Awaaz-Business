@@ -1,0 +1,13 @@
+{
+  "name": "awaaz-business",
+  "private": true,
+  "scripts": {
+    "setup": "npm install --prefix server && npm install --prefix web && npm install --prefix e2e",
+    "infra": "docker compose up -d mongo redis kafka",
+    "build": "npm run build --prefix web",
+    "start": "npm run infra && npm run build && npm start --prefix server",
+    "test": "npm test --prefix server",
+    "test:isolation": "npm run test:isolation --prefix server",
+    "test:e2e": "npm run build && npm test --prefix e2e"
+  }
+}

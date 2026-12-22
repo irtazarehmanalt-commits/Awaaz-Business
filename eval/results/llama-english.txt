@@ -1,0 +1,19 @@
+english c01 ok   85.5s 
+english c02 ok   120.2s 
+english c03 ok   96.7s 
+english c04 ok   49.1s 
+english c05 ok   29.5s 
+english c06 ok   16.4s 
+english c07 ok   34.2s 
+english c08 ok   19.2s 
+english c09 ok   20.8s 
+english c10 ok   17.1s 
+english c11 ok   13.5s 
+english c12 ok   15.1s 
+english c13 ok   4.1s 
+english c14 ok   18.4s 
+
+Interpreter: ollama llama3.1:latest
+| Set | Commands | Understood correctly | Accuracy | WER | Avg seconds |
+|---|---|---|---|---|---|
+| english | 14 | 14 | 100% | - | 38.6 |

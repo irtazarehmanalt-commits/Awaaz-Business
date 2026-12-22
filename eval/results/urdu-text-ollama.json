@@ -1,0 +1,202 @@
+{
+  "mode": "urdu-text",
+  "interpreter": "ollama qwen3:4b",
+  "date": "2026-12-19T23:49:46.773Z",
+  "groups": [
+    {
+      "language": "urdu-text",
+      "total": 14,
+      "correct": 10,
+      "wer": null,
+      "seconds": 4.128214285714287,
+      "rows": [
+        {
+          "id": "c01",
+          "english": "Send a bill of five thousand rupees to Ahmed.",
+          "got": [
+            {
+              "intent": "create_invoice",
+              "customerName": "Ahmed",
+              "amount": 5000
+            }
+          ],
+          "ok": true,
+          "seconds": 8.654
+        },
+        {
+          "id": "c02",
+          "english": "Ahmed gave two thousand rupees today",
+          "got": [
+            {
+              "intent": "record_payment",
+              "customerName": "Ahmed",
+              "amount": 2000
+            }
+          ],
+          "ok": true,
+          "seconds": 3.598
+        },
+        {
+          "id": "c03",
+          "english": "Put fifty packs of tea in a four-hundred-rupee stock.",
+          "got": [
+            {
+              "intent": "add_stock",
+              "itemName": "tea",
+              "quantity": 50,
+              "unitPrice": 400
+            }
+          ],
+          "ok": true,
+          "seconds": 5.021
+        },
+        {
+          "id": "c04",
+          "english": "Remind Balal of the rest of his money.",
+          "got": [
+            {
+              "intent": "send_reminder",
+              "customerName": "Balal",
+              "message": "the rest of his money"
+            }
+          ],
+          "ok": false,
+          "seconds": 3.388
+        },
+        {
+          "id": "c05",
+          "english": "How many goats did I have today? Whose money is left?",
+          "got": [
+            {
+              "intent": "query_sales",
+              "period": "today"
+            },
+            {
+              "intent": "query_dues"
+            }
+          ],
+          "ok": true,
+          "seconds": 3.162
+        },
+        {
+          "id": "c06",
+          "english": "Add new customer feedback, phone number is zero three hundred twelve thirty-one five hundred six.",
+          "got": [
+            {
+              "intent": "create_customer",
+              "customerName": "feedback",
+              "phone": "0300231506"
+            }
+          ],
+          "ok": false,
+          "seconds": 5.014
+        },
+        {
+          "id": "c07",
+          "english": "Cut the last bill of Ahmed by 500 rupees, and tell me who's my best customer this month.",
+          "got": [
+            {
+              "intent": "apply_discount",
+              "customerName": "Ahmed",
+              "amount": 500
+            },
+            {
+              "intent": "query_best_customer",
+              "period": "month"
+            }
+          ],
+          "ok": true,
+          "seconds": 4.873
+        },
+        {
+          "id": "c08",
+          "english": "Send Ahmed a bill of five thousand, no, six thousand.",
+          "got": [
+            {
+              "intent": "create_invoice",
+              "customerName": "Ahmed",
+              "amount": 6000,
+              "itemName": "fan"
+            }
+          ],
+          "ok": true,
+          "seconds": 5.05
+        },
+        {
+          "id": "c09",
+          "english": "I have spent three thousand rupees on electricity.",
+          "got": [
+            {
+              "intent": "record_expense",
+              "amount": 3000
+            }
+          ],
+          "ok": true,
+          "seconds": 3.28
+        },
+        {
+          "id": "c10",
+          "english": "Tell Sanaa that her suit is ready.",
+          "got": [
+            {
+              "intent": "send_message",
+              "customerName": "Sanaa",
+              "message": "Your suit is ready."
+            }
+          ],
+          "ok": true,
+          "seconds": 3.316
+        },
+        {
+          "id": "c11",
+          "english": "The price of sugar is now one hundred the same rupees",
+          "got": [
+            {
+              "intent": "set_price",
+              "itemName": "sugar",
+              "unitPrice": 100
+            }
+          ],
+          "ok": false,
+          "seconds": 3.777
+        },
+        {
+          "id": "c12",
+          "english": "Cancel the last bill of Balal.",
+          "got": [
+            {
+              "intent": "cancel_invoice",
+              "customerName": "Balal"
+            }
+          ],
+          "ok": false,
+          "seconds": 2.901
+        },
+        {
+          "id": "c13",
+          "english": "How will the weather be tomorrow?",
+          "got": [
+            {
+              "intent": "unsupported"
+            }
+          ],
+          "ok": true,
+          "seconds": 2.366
+        },
+        {
+          "id": "c14",
+          "english": "Send Ahmed the chair bill.",
+          "got": [
+            {
+              "intent": "create_invoice",
+              "customerName": "Ahmed",
+              "itemName": "chair"
+            }
+          ],
+          "ok": true,
+          "seconds": 3.395
+        }
+      ]
+    }
+  ]
+}

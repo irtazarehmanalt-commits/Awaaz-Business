@@ -1,0 +1,9 @@
+**/node_modules
+**/.venv
+**/dist
+.env
+.git
+docs
+e2e
+**/models--*
+ai

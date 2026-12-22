@@ -1,0 +1,19 @@
+urdu-text c01 ok   8.7s 
+urdu-text c02 ok   3.6s 
+urdu-text c03 ok   5.0s 
+urdu-text c04 FAIL 3.4s Remind Balal of the rest of his money. -> [{"intent":"send_reminder","customerName":"Balal","message":"the rest of his money"}]
+urdu-text c05 ok   3.2s 
+urdu-text c06 FAIL 5.0s Add new customer feedback, phone number is zero three hundred twelve thirty-one five hundred six. -> [{"intent":"create_customer","customerName":"feedback","phone":"0300231506"}]
+urdu-text c07 ok   4.9s 
+urdu-text c08 ok   5.0s 
+urdu-text c09 ok   3.3s 
+urdu-text c10 ok   3.3s 
+urdu-text c11 FAIL 3.8s The price of sugar is now one hundred the same rupees -> [{"intent":"set_price","itemName":"sugar","unitPrice":100}]
+urdu-text c12 FAIL 2.9s Cancel the last bill of Balal. -> [{"intent":"cancel_invoice","customerName":"Balal"}]
+urdu-text c13 ok   2.4s 
+urdu-text c14 ok   3.4s 
+
+Interpreter: ollama qwen3:4b
+| Set | Commands | Understood correctly | Accuracy | WER | Avg seconds |
+|---|---|---|---|---|---|
+| urdu-text | 14 | 10 | 71% | - | 4.1 |
